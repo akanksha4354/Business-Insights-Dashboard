@@ -55,5 +55,12 @@ The dashboard provides:
 ---
 
 ## 📌 Author
-**Kasana Akanksha**  
-📍 Data Analytics Enthusiast
+## 👩‍💻 Author
+**Akanksha kasana**  
+📧 reddyakanksha75@gmail.com  
+🔗 https://github.com/akanksha4354
+
+---
+🌟 If You Like This Project
+
+⭐ Star this repo on GitHub
